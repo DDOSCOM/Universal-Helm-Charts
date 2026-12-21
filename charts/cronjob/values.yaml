@@ -5,6 +5,8 @@ name: ""
 
 # This is the schedule of our cronjob, by default once an day at midnight
 schedule: ""
+# Optional IANA time zone for CronJob scheduling (Kubernetes 1.27+).
+timeZone: ""
 # schedule: "0 0 * * *"  # Example for once a day at midnight (utc)
 
 # This restricts jobs from every running concurrently
