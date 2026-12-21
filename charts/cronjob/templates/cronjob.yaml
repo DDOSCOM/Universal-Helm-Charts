@@ -9,6 +9,9 @@ metadata:
 {{- include "labels" . | indent 2 }}
 spec:
   schedule: {{ required "Please specify cronjob schedule, eg 0 0 * * * for once-per-day." .Values.schedule | quote }}
+  {{- with .Values.timeZone }}
+  timeZone: {{ . | quote }}
+  {{- end }}
   concurrencyPolicy: {{ default "Forbid" .Values.concurrencyPolicy | quote }}
   successfulJobsHistoryLimit: {{ default 1 .Values.successfulJobsHistoryLimit }}
   failedJobsHistoryLimit: {{ default 3 .Values.failedJobsHistoryLimit }}
