@@ -2,6 +2,24 @@ apiVersion: v1
 entries:
   cronjob:
   - apiVersion: v1
+    created: "2026-12-21T03:01:42.991259-05:00"
+    description: The Universal Cronjob Helm Chart
+    digest: 9560097d33654a032051c91b4a8e641fce553056eb8a44afff67551286a81282
+    home: https://github.com/MefistoBaal/Universal-Helm-Charts
+    keywords:
+    - cronjob
+    - helm
+    maintainers:
+    - email: shurtado@ddoscom.tech
+      name: MefistoBaal
+    name: cronjob
+    sources:
+    - https://github.com/MefistoBaal/Universal-Helm-Charts/charts/deployment
+    - https://helm.mefistobaal.tech
+    urls:
+    - https://github.com/DDOSCOM/Universal-Helm-Charts/releases/download/cronjob-1.0.7/cronjob-1.0.7.tgz
+    version: 1.0.7
+  - apiVersion: v1
     created: "2024-08-30T01:38:39.59908817Z"
     description: The Universal Cronjob Helm Chart
     digest: b85f4b48378fa69deee81aa54976262bc513a60e80efe0e00d457224f5777b2c
@@ -657,3 +675,4 @@ entries:
     - https://github.com/MefistoBaal/Universal-Helm-Charts/releases/download/statefulset-1.0.0/statefulset-1.0.0.tgz
     version: 1.0.0
 generated: "2024-08-30T01:38:39.983278459Z"
+
