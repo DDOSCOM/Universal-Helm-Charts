@@ -82,6 +82,8 @@ service:
   targetPort: 80
   name: default-service
   # externalTrafficPolicy: Local
+  # Set to false if your LoadBalancer does not need NodePorts. Kubernetes defaults to true.
+  # allocateLoadBalancerNodePorts: false
   additionalPorts: []
 
 # Additional container ports to open
