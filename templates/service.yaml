@@ -20,6 +20,9 @@ metadata:
 # Service definition
 spec:
   type: {{ .Values.service.type }}
+{{- if and (eq .Values.service.type "LoadBalancer") (kindIs "bool" .Values.service.allocateLoadBalancerNodePorts) }}
+  allocateLoadBalancerNodePorts: {{ .Values.service.allocateLoadBalancerNodePorts }}
+{{- end }}
 {{- if default false .Values.service.headless }}
   clusterIP: None
 {{- end }}
